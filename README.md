@@ -158,3 +158,32 @@ Component Interactions:
     - title (STRING)
     - description (STRING)
     - url (STRING)
+
+## Screenshots
+
+### 1. Terraform Infrastructure Deployment
+Provisioning GCP resources (IAM, Artifact Registry, Cloud Run Job, and BigQuery) using `terraform apply`:
+
+![Terraform Apply Output](./screenshots/Screenshot%20from%202026-10-19%2019-40-20.png)
+
+### 2. Cloud Run Job Execution
+Successful execution of the `batchnews` Cloud Run Job in the Google Cloud Console:
+
+![Cloud Run Job Execution](./screenshots/Screenshot%20from%202026-10-19%2019-44-07.png)
+
+### 3. Cloud Run Job Logs
+Execution logs confirming articles fetched from NewsAPI and ingested into BigQuery:
+
+![Cloud Run Job Logs](./screenshots/Screenshot%20from%202026-10-19%2019-45-48.png)
+
+### 4. BigQuery Dataset & Table
+Terraform-provisioned `batchnews` dataset and `batchnewstable` table in BigQuery:
+
+![BigQuery Dataset](./screenshots/Screenshot%20from%202026-10-19%2019-47-39.png)
+
+![BigQuery Table](./screenshots/Screenshot%20from%202026-10-19%2019-47-50.png)
+
+### 5. BigQuery Table Data Preview
+Preview of the ingested news articles (`title`, `description`, and `url`) in `batchnewstable`:
+
+![BigQuery Table Preview](./screenshots/Screenshot%20from%202026-10-19%2019-48-22.png)
